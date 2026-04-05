@@ -1,0 +1,117 @@
+/*
+ article.inicio > div {
+    background-color: red;
+}*/
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel+Decorative:wght@400;700;900&family=MedievalSharp&family=Playwrite+DK+Uloopet+Guides&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: rgb(231, 229, 205);
+    
+}
+
+header {
+    background-image: linear-gradient(to top, rgb(75, 7, 7), rgb(0, 0, 0));
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-family: Cinzel Decorative, serif;
+    padding: 70px;
+    font-size: 60px;
+    text-shadow: 3px 3px 6px rgb(207, 177, 25);
+}
+
+header p {
+    font-weight: 10px;
+    font-size: 20px;
+    font-style: italic;
+    padding: 10px;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.993);
+    padding: 10px;
+}
+
+nav > a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    transition: .9s;
+    font-style: bolder;
+
+}
+nav a:hover {
+    background-color: rgb(231, 134, 134);
+    color: rgb(167, 28, 28);
+    text-decoration: underline;
+    border-radius: 10px;
+}
+
+main {
+    margin: auto;
+    min-width: 200px;
+    max-width: 1500px;   
+ }
+
+main p {
+    font-family: MedievalSharp, cursive;
+    padding: 10px;
+    text-align: justify;
+    line-height: 1em;
+    text-indent: 20px;
+}
+
+article.inicio {
+    display: flex;
+    background-color: rgb(231, 229, 205);
+    color: rgb(0, 0, 0);
+}
+
+article.inicio > div {}
+
+a {
+    text-decoration: none;
+    color: rgb(73, 63, 5);
+}
+
+ a.meio:hover {
+    color: rgb(192, 9, 9);
+    text-decoration: underline;
+}
+
+p.semifinal {
+    background-color: rgb(75, 7, 7);
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 20px 20px 0px 0px;
+    font-style: italic;
+}
+strong {
+    font-style: bold;
+    font-size: 17px;
+}
+
+div.video {
+    background-color: rgb(75, 7, 7);
+    display: flex;
+    justify-content: center;
+    padding: 50px 0px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    padding: 5px;
+}
